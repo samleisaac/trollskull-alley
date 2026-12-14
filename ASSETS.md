@@ -11,7 +11,7 @@
 
 署名示例
 
-> 巨魔颅骨巷 / Trollskull Alley，samleisaac，https://github.com/samleisaac/trollskull-alley 。原创美术资源采用 CC BY-NC 4.0，https://creativecommons.org/licenses/by-nc/4.0/ 。如有改动，请在这里说明。
+> 《巨魔颅骨巷 / Trollskull Alley》，作者浮生。[项目来源](https://github.com/samleisaac/trollskull-alley) · [原创美术资源许可 CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。如有改动，请在这里说明。
 
 模型经程序生成或转成 JSON、二进制网格、单文件 HTML 后，原有美术内容的许可范围不变。独立复用 MIT 完成的程序和着色器、换用自己的场景时，无须采用本项目美术资源的许可。
 
@@ -23,4 +23,4 @@ Trollskull Alley is an unofficial fan project under the Wizards Fan Content Poli
 
 ## English
 
-Software and accompanying technical documentation are under MIT. Original models, textures, masks, graphics, rendered images and scene data are available for **noncommercial use only** under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Credit samleisaac, link to this repository and the license, and identify changes. Third-party IP is excluded from both grants.
+Software and accompanying technical documentation are under MIT. Original models, textures, masks, graphics, rendered images and scene data are available for **noncommercial use only** under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Credit **浮生**, link to this repository and the license, and identify changes. Third-party IP is excluded from both grants.

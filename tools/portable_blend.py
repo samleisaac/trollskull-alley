@@ -7,6 +7,7 @@ import bpy
 def validate():
     assert not bpy.data.libraries
     assert len(bpy.data.scenes) == 19
+    assert all(sc.get('作者') == '浮生' and 'by 浮生.' in sc.get('资源许可', '') for sc in bpy.data.scenes)
     assert len([i for i in bpy.data.images if i.packed_file]) == 13
     unexpected = [p for p in bpy.utils.blend_paths(absolute=False) if p and not p.startswith('//')]
     assert not unexpected, f'{len(unexpected)} nonportable paths remain'
@@ -46,7 +47,8 @@ if __name__ == '__main__':
                 item.library_weak_reference.filepath = '//exterior.blend'
         for sc in bpy.data.scenes:
             sc['项目'] = '巨魔颅骨巷 · Trollskull Alley'
-            sc['资源许可'] = 'CC BY-NC 4.0 — original artwork by samleisaac. Third-party IP excluded.'
+            sc['作者'] = '浮生'
+            sc['资源许可'] = 'CC BY-NC 4.0 — original artwork by 浮生. Third-party IP excluded.'
             sc['项目来源'] = 'https://github.com/samleisaac/trollskull-alley'
             sc['同人声明'] = 'Unofficial fan content. Not approved or endorsed by Wizards of the Coast. © Wizards of the Coast LLC.'
             sc.render.filepath = '//renders/' + sc.name + '.png'

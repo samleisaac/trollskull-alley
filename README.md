@@ -1,5 +1,7 @@
 # 巨魔颅骨巷 · Trollskull Alley
 
+**作者　浮生**
+
 在深水城北区逛一条会随天气变化的街巷。清晨能看到送货车和刚晾起的衣服，黄昏有热食摊，雨夜能看到石板路上的灯影。点进店里，可以换楼层，也可以站在门口看陈列。
 
 An unofficial, fan-made Blender diorama and offline WebGL 2 viewer. Explore four weather scenes, seven shops with fifteen interiors, and a five-level manor. The interface is in Simplified Chinese.

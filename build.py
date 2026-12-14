@@ -51,7 +51,7 @@ def pack(assets, output):
     html = read('index.html')
     notice = (ROOT / 'LICENSE').read_text(encoding='utf-8').strip()
     html = html.replace('<!doctype html>', '<!doctype html>\n<!--\n' + notice +
-        '\n\nOriginal artwork by samleisaac: CC BY-NC 4.0, noncommercial use only.\n'
+        '\n\nOriginal artwork by 浮生: CC BY-NC 4.0, noncommercial use only.\n'
         'https://creativecommons.org/licenses/by-nc/4.0/\n'
         'https://github.com/samleisaac/trollskull-alley\n'
         'Unofficial fan project. Third-party rights are not included.\n-->')
