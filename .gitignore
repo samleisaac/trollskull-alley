@@ -1,0 +1,14 @@
+/checks/
+/dist/
+/.build/
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.blend@
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+node_modules/

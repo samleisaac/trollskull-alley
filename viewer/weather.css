@@ -1,0 +1,30 @@
+#weather-dock{position:absolute;z-index:2;bottom:clamp(21px,3.28vw,40px);left:50%;transform:translateX(-50%);color:#d7d9d3;display:flex;align-items:center;gap:7px}
+#weather{display:flex;border:1px solid #cbb27f5c;border-radius:6px;box-shadow:0 5px 18px #04071448;padding:4px;gap:3px;white-space:nowrap;background:#0c181deb;backdrop-filter:blur(13px)}
+#weather button,#motion{cursor:pointer;color:#e0dccc;font-size:13px;font-weight:500;padding:11px 17px;border-radius:4px;letter-spacing:.11em;white-space:nowrap;transition:background-color .16s,color .16s}
+#weather button{border:0;background:transparent}
+#weather button:hover{background-color:#465055}
+#weather button[aria-pressed=true]{color:#201a18;background:#e4c38f}
+[data-weather="dawn"] #weather button[aria-pressed=true]{background:#eadcc4}
+[data-weather="night"] #weather button[aria-pressed=true]{background:#c3cde5}
+[data-weather="rain"] #weather button[aria-pressed=true]{background:#a9d0d8}
+#motion{display:none;background:#0e1a21f2;border:1px solid #c7a87261;font-size:11px;padding:12px 10px}
+body[data-weather="rain"]:not(.indoor) #motion{display:inline-block}
+.street #weather-dock,.indoor #weather-dock{right:clamp(20px,3.5vw,54px);top:calc(clamp(24px,4.2vw,57px) + 60px);left:auto;bottom:auto;transform:none}
+.street #weather button,.indoor #weather button{padding:9px 12px;font-size:12px}
+.street #weather-dock{flex-direction:row-reverse}
+body[data-weather="dawn"] .masthead,body[data-weather="dawn"] .legend,body[data-weather="dusk"] .legend,.street .masthead,.compass{filter:drop-shadow(0 1px 2px #040c10) drop-shadow(0 3px 10px #04121a9c)}
+:is(body[data-weather="dawn"],body[data-weather="dusk"]) :is(.eyebrow,.subtitle,.legend p,.legend #selection,.compass){color:#ffe8bd}
+#shops-menu{z-index:8}
+@media(max-width:960px){#weather button{padding:10px 13px}.legend .desktop-help{display:none}.legend #selection{font-size:11px}.indoor #weather-dock,.street #weather-dock{right:14px}}
+@media(max-width:680px) and (orientation:portrait){#weather-dock,.street #weather-dock,.indoor #weather-dock{left:50%;transform:translateX(-50%);right:auto;top:132px;bottom:auto;gap:5px}.indoor #weather-dock{top:120px}.street #weather-dock{top:83px;flex-direction:row}.street #weather button,.indoor #weather button,#weather button{padding:10px 12px;font-size:12px}.indoor #levels{bottom:89px}#motion{font-size:11px;padding:11px 8px}.street #stops{bottom:91px}}
+@media(max-width:360px){#weather button,.street #weather button,.indoor #weather button{padding:10px 8px}.toolbar button{min-width:31px}}
+@media(max-height:520px) and (orientation:landscape){#weather-dock,.indoor #weather-dock,.street #weather-dock{right:11px;top:60px;left:auto;bottom:auto;transform:none;flex-direction:row-reverse}#weather button,.indoor #weather button,.street #weather button,#motion{padding:6px 8px;font-size:11px}.legend{display:none}.masthead h1{font-size:20px}}
+@media(max-height:650px) and (orientation:portrait){#weather-dock,.indoor #weather-dock{top:83px}.masthead .subtitle,.indoor .masthead .subtitle,.legend{display:none}.masthead,.indoor .masthead{top:12px}.masthead .eyebrow{margin-bottom:3px}.masthead h1{font-size:22px}.street #weather-dock{top:55px}}
+@media(max-width:420px){.street .compass{top:22px;bottom:auto;right:19px}.street #stops:not([hidden]){gap:3px}.street #stops button{width:39px}.street #stops #door{width:auto;padding-inline:10px}}
+@media(max-width:680px) and (orientation:portrait){body:not(.street) #near-door{bottom:92px}.near:has(#near-door:not([hidden])) .legend{display:none}}
+@media(min-width:681px){#near-door:not([hidden]){bottom:110px}}
+@media(max-height:520px) and (orientation:landscape){#near-door:not([hidden]){bottom:18px}}
+#credits{border-top:1px solid #bfa37924;font-size:11px;color:#c9bb9d;line-height:1.65;padding:9px 10px 0}
+#credits summary{cursor:pointer}
+#credits div{padding:6px 0}
+#credits a{color:#e3bc81}

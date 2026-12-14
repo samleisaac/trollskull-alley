@@ -1,0 +1,34 @@
+[hidden]{display:none!important}
+#shops-open{background:#dec08c;color:#231c12;font-weight:600;letter-spacing:.06em}
+#shops-open[aria-expanded=true]{background:#f1d9ac}
+#return{color:#edcb94;border-right:1px solid #c7ad805c}
+#threshold[aria-pressed=true]{background:#976c3747;color:#f0ce93}
+.indoor.inside .masthead{filter:drop-shadow(0 1px 3px #000) drop-shadow(0 1px 5px #030b10)}
+.indoor.inside .eyebrow,.indoor.inside .subtitle{display:none}
+@media(max-width:360px){.indoor .toolbar button{padding:7px 5px;min-width:29px}}
+#shops-menu{position:absolute;z-index:8;right:clamp(20px,3.5vw,54px);top:calc(clamp(24px,4.2vw,57px) + 63px);width:288px;padding:15px 15px 12px;color:#efe5cf;background:linear-gradient(143deg,#15272bfa,#0b171bfa);border:1px solid #c6a77066;box-shadow:0 20px 68px #0007;border-radius:5px;max-height:calc(100dvh - 165px);overflow:auto}
+#shops-menu p{margin:1px 10px 10px;font:16px "SimSun",serif;letter-spacing:.22em;color:#dbb77b}
+#directory button{display:flex;width:100%;justify-content:space-between;align-items:center;border:0;border-top:1px solid #bfa37924;background:none;color:#ede6d6;min-height:44px;cursor:pointer;text-align:left;letter-spacing:.055em;padding:10px}
+#directory button:hover,#directory button[aria-current=true]{background:#d9ae7223;color:#f6d395}
+#directory small{letter-spacing:.055em;font-size:11px;color:#bcaa88;margin-left:10px}
+#levels,#near-door{position:absolute;left:50%;transform:translateX(-50%);bottom:clamp(25px,4vh,52px);border-radius:6px;padding:5px;display:flex;gap:3px;align-items:center;background:#101d21e6;border:1px solid #c6a7715e;box-shadow:0 8px 16px #0005}
+#levels button,#near-door,#stops #door{margin:0;padding:10px 16px;min-height:41px;background:none;border:0;border-radius:4px;color:#e2dac5;white-space:nowrap;cursor:pointer;letter-spacing:.061em;font-size:13px;line-height:1.4}
+#levels button:hover{background:#bd9e5933}
+#levels button[aria-pressed=true],#near-door,#stops #door{background:#dfbf87;color:#281d0f}
+#stops #door{padding:6px 13px;min-height:32px}
+#oldhouse{position:absolute;inset:0;z-index:14;background:#0d1c21}
+#oldhouse iframe{border:0;width:100%;height:100%}
+#house-back{position:absolute;top:3.8vh;left:50%;transform:translateX(-50%);z-index:1;background:#132125ed;color:#e1c58c;border:1px solid #d3ac6d77;border-radius:5px;padding:11px 20px;cursor:pointer}
+.indoor #toggle-labels,.indoor #street-view,.indoor .compass,.indoor .legend{display:none}
+.indoor .masthead{top:clamp(22px,4.2vw,53px)}
+.indoor h1{font-size:clamp(25px,2.5vw,36px)}
+.indoor .masthead .subtitle{display:block;color:#c9b99c;letter-spacing:.12em;font-size:13px}
+.indoor .masthead{filter:drop-shadow(0 2px 4px #060e14)}
+button:focus-visible{outline:2px solid #edce8c;outline-offset:2px}
+@media(max-width:900px){#levels button{font-size:12px;padding:9px 12px}.indoor .legend{display:none}}
+@media(max-width:680px){#shops-menu{left:50%;right:auto;transform:translateX(-50%);top:auto;bottom:91px;max-height:calc(100dvh - 112px);width:min(315px,calc(100vw - 34px))}#levels,#near-door{bottom:88px}.toolbar button{padding:8px 8px;min-width:38px}.toolbar .zoom-button{min-width:32px}#levels button{padding:8px 10px}#house-back{left:20px;transform:none;top:auto;bottom:calc(176px + env(safe-area-inset-bottom));padding:6px 11px}.indoor .masthead{left:20px;top:24px}#stops:not([hidden]){gap:6px}}
+@media(max-width:391px){.toolbar button{font-size:11px;padding:8px 6px;min-width:35px}.toolbar .zoom-button{min-width:30px}.toolbar .tool-separator{margin:0}.toolbar{padding:3px;gap:1px}#levels button{font-size:11px;padding:8px 9px}}
+@media(max-height:520px) and (orientation:landscape){#levels,#near-door{bottom:12px}#levels button{min-height:29px;padding:6px 10px}#shops-menu{left:auto;right:12px;transform:none;top:65px;bottom:auto;width:255px;max-height:calc(100dvh - 84px)}.indoor .masthead{top:14px}.indoor .masthead .subtitle{font-size:11px;margin-top:3px}#house-back{left:54%;top:7px;bottom:auto;padding:7px 12px}}
+@media(max-width:680px) and (orientation:portrait){#house-back{bottom:calc(239px + env(safe-area-inset-bottom));left:16px}}
+@media(min-width:681px) and (max-width:980px){#house-back{top:19%;left:9%}.toolbar{right:15px}.masthead{left:17px}.toolbar button{padding:9px}}
+@media(max-width:380px){#levels button{font-size:10px;padding:7px 6px}}

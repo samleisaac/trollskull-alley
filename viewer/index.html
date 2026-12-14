@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111e20">
+  <title>巨魔颅骨巷 · 街巷天候</title>
+  <link rel="stylesheet" href="alley.css">
+  <link rel="stylesheet" href="interior.css">
+  <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+  <main id="viewer" aria-label="巨魔颅骨巷三维街区模型">
+    <canvas id="scene" tabindex="0" aria-label="三维模型，拖动旋转，滚轮缩放；按住 Shift 拖动平移"></canvas>
+    <div id="labels" class="off" aria-label="地点标记"></div>
+    <header class="masthead">
+      <p class="eyebrow">深水城 <span></span> 北区</p>
+      <h1>巨魔颅骨巷</h1>
+      <p class="subtitle">七家店铺 <i></i> 巨魔颅骨庄园</p>
+    </header>
+    <div id="weather-dock">
+      <nav id="weather" aria-label="光照与天气">
+        <button data-weather-id="0">清晨</button>
+        <button data-weather-id="1" aria-pressed="true">黄昏</button>
+        <button data-weather-id="2">星夜</button>
+        <button data-weather-id="3">雨夜</button>
+      </nav>
+      <button id="motion">暂停雨景</button>
+    </div>
+    <nav class="toolbar" aria-label="模型视图">
+      <button id="shops-open" aria-controls="shops-menu" aria-expanded="false">逛店</button>
+      <button id="return" hidden>回巷</button>
+      <button id="threshold" aria-pressed="false" hidden>门口看</button>
+      <button id="street-view" type="button" aria-pressed="false">街景</button>
+      <button id="toggle-labels" type="button" aria-pressed="false">地点<span class="switch-dot"></span></button>
+      <button id="top-view" type="button" aria-pressed="false">正俯</button>
+      <button id="reset-view" type="button">复位</button>
+      <span class="tool-separator"></span>
+      <button id="zoom-in" class="zoom-button" type="button" aria-label="放大">＋</button>
+      <button id="zoom-out" class="zoom-button" type="button" aria-label="缩小">−</button>
+    </nav>
+    <aside id="shops-menu" hidden aria-label="选择店铺"><p>巨魔颅骨巷</p><div id="directory"></div>
+    <details id="credits">
+      <summary>非官方同人作品 · 许可</summary>
+      <div>巨魔颅骨巷 · samleisaac<br>代码采用 MIT 许可。原创模型与贴图采用 CC BY-NC 4.0，限非商业使用。<br>本作品遵循 Wizards 同人内容政策，未获其批准或背书。部分内容归 Wizards of the Coast 所有。© Wizards of the Coast LLC.<br>
+        <a href="https://github.com/samleisaac/trollskull-alley/blob/main/ASSETS.md" target="_blank" rel="noopener noreferrer">来源与许可说明</a>
+      </div>
+    </details></aside>
+    <div id="stops" hidden><button id="prev" aria-label="上一处">‹</button><span id="stop-title"></span><button id="door" type="button">进店</button><button id="next" aria-label="下一处">›</button></div>
+    <button id="near-door" hidden></button>
+    <nav id="levels" aria-label="楼层" hidden></nav>
+    <section id="oldhouse" hidden><button type="button" id="house-back">‹ 回到街巷</button><iframe title="巨魔颅骨庄园" allowfullscreen></iframe></section>
+    <div class="compass" aria-hidden="true"><span id="north-arrow">↑</span><b>北</b></div>
+    <footer class="legend">
+      <p id="selection" aria-live="polite">整巷总览</p>
+      <p class="desktop-help">拖动旋转 <span>·</span> 滚轮缩放 <span>·</span> 右键 / Shift 拖动平移</p>
+      <p class="touch-help">单指旋转 <span>·</span> 双指缩放与平移</p>
+    </footer>
+    <div id="notice" role="status"><span class="loading-mark"></span><p>正在展开街区</p></div>
+  </main>
+  <script src="model.js"></script>
+  <script src="shops.js"></script>
+  <script src="manor-embed.js"></script>
+  <script src="atmosphere.js"></script>
+  <script src="viewer.js"></script>
+</body>
+</html>

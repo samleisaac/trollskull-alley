@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.blend binary
+*.bin binary
+*.webp binary
+*.png binary
+assets/*.json -diff linguist-generated=true
+manor/*.svg text eol=lf
